@@ -1,2 +1,3 @@
 Welcome to the public wiki!
-<element onclick="functionToExecute()">Click</element>
+<button onclick="functionToExecute()">Click</button>
+
