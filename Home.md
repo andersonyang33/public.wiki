@@ -1,3 +1,7 @@
 Welcome to the public wiki!
-<button onclick="functionToExecute()">Click</button>
+<div>
+  <p class="name">freeCodeCamp</p>
+  <button>Change to Blue</button>
+</div>
+
 
